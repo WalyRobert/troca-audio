@@ -1,3 +1,5 @@
+![Troca Audio](troca-audio-banner.jpeg)
+
 # Troca Audio
 
 ## Escolha de provedor e chave por aba
